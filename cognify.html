@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cognify - Dementia Awareness</title>
+    <link rel="stylesheet" href="cognify.css" />
+</head>
+<body>
+    <header>
+        <h1 class="logo">Cognify</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#symptoms">Symptoms</a></li>
+                <li><a href="#prevention">Prevention</a></li>
+                <li><a href="#care">Care Tips</a></li>
+                <li><a href="#test">Memory Test</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="section home">
+        <h2>Understanding Dementia</h2>
+        <p>Dementia is a condition that affects memory, thinking, and behavior. 
+        Cognify helps you learn, detect early signs, and support loved ones.</p>
+        <button class="btn" onclick="scrollToTest()">Take Memory Test</button>
+    </section>
+
+    <!-- SYMPTOMS -->
+    <section id="symptoms" class="section">
+        <h2>Common Symptoms</h2>
+        <div class="cards">
+            <div class="card">Memory loss</div>
+            <div class="card">Difficulty planning</div>
+            <div class="card">Confusion</div>
+            <div class="card">Mood changes</div>
+            <div class="card">Misplacing items</div>
+        </div>
+    </section>
+
+    <!-- PREVENTION -->
+    <section id="prevention" class="section alt">
+        <h2>Prevention Tips</h2>
+        <ul class="list">
+            <li>Stay mentally active (puzzles, reading, learning)</li>
+            <li>Exercise regularly</li>
+            <li>Eat a balanced diet</li>
+            <li>Maintain social connections</li>
+            <li>Get quality sleep</li>
+        </ul>
+    </section>
+
+    <!-- CARE -->
+    <section id="care" class="section">
+        <h2>Care Tips</h2>
+        <ul class="list">
+            <li>Use simple language</li>
+            <li>Create a safe environment</li>
+            <li>Be patient and calm</li>
+            <li>Keep routines consistent</li>
+            <li>Give emotional support</li>
+        </ul>
+    </section>
+
+    <!-- MEMORY TEST -->
+    <section id="test" class="section alt">
+        <h2>Quick Memory Test</h2>
+        <p>Memorize the 5 words below. They will disappear in 6 seconds!</p>
+
+        <div id="wordBox" class="word-box"></div>
+
+        <button class="btn" onclick="startTest()">Start Test</button>
+
+        <div id="answerSection" class="hidden">
+            <input type="text" id="userAnswer" placeholder="Enter words separated by commas" />
+            <button class="btn" onclick="checkAnswer()">Submit</button>
+        </div>
+
+        <p id="result"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Cognify | Dementia Awareness Project</p>
+    </footer>
+
+    <script src="cognify.js"></script>
+</body>
+</html>
